@@ -19,7 +19,7 @@
   </header>
   <main class="document" id="main">
     <h1>Privacy Policy</h1>
-    <p class="details">Alt+Q Notes · RICO · Effective September 15, 2026 · Last updated November 25, 2026</p>
+    <p class="details">Alt+Q Notes · RICO · Effective September 15, 2026 · Last updated December 3, 2026</p>
     <p class="release-note"><strong>Version coverage.</strong> Alt+Q Notes v0.4.0 and later support optional Google Drive sync. The Drive disclosures below apply only when you connect sync. Earlier versions keep notes and attachments in your Chrome profile.</p>
     <h2>1. Scope</h2>
     <p>This policy explains how the <strong>Alt+Q Notes</strong> Chrome extension handles information when you create notes, attach images, save tabs, use the local calendar view, save a draft, connect optional Google Drive sync, and use features covered by usage analytics.</p>
@@ -29,11 +29,14 @@
 <tr><td>Note content, formatting, colors, ordering, and creation, modification, and deletion timestamps</td><td>Creating, displaying, organizing, and restoring notes</td><td>Stored locally; saved notes and their ordering also sync to your Drive if you connect sync</td></tr>
 <tr><td>Images and screenshots you paste, including image dimensions and formats</td><td>Attaching and previewing images</td><td>Stored locally; attachments to saved notes also sync to your Drive if you connect sync</td></tr>
 <tr><td>Open-tab titles and URLs read by tab-selection features, saved tabs, and note sources</td><td>Selecting tabs, saving links to notes, and reopening them</td><td>Processed locally for selection; only tabs and sources you save with a note are included in sync</td></tr>
+<tr><td>Page screenshots used as saved-tab previews in v0.4.4 and later</td><td>Showing a preview for a tab you save or refresh</td><td>Cached in your current Chrome profile and excluded from Drive sync and analytics</td></tr>
+<tr><td>Names, colors, and membership of Chrome tab groups in v0.4.4 and later</td><td>Showing open groups and updating links for groups you explicitly connect to a note</td><td>Group connections are stored locally. Tab titles and links saved in notes can sync to your Drive</td></tr>
 <tr><td>Note, revision, image and device identifiers, attachment hashes, and deletion records</td><td>Maintaining note relationships, ordering, Trash, sync integrity, and conflict recovery</td><td>Stored locally; technical records needed for sync are also stored in your Drive if you connect sync</td></tr>
 <tr><td>Unsaved draft text, images, and tab links</td><td>Resuming edits after the editor or browser closes</td><td>Stored locally in the current Chrome profile</td></tr>
 <tr><td>Installation identifiers, usage events, and environment information</td><td>Analyzing feature use, return use, and task success or failure, and improving the product</td><td>Sent to PostHog in builds with analytics enabled</td></tr>
 </tbody></table></div>
-    <p>The extension reads tab information in response to user actions needed for its note-taking features. It does not continuously collect your full browsing history. Image pasting is initiated by you; the extension does not continuously monitor your clipboard.</p>
+    <p>The extension reads tab information in response to user actions such as saving tabs or connecting a group to a note. Once you connect a group, the extension reads changes to that group to keep its saved links current. It does not continuously collect your full browsing history. Image pasting is initiated by you; the extension does not continuously monitor your clipboard.</p>
+    <p>Starting with v0.4.4, Chrome asks for site access at installation to enable previews for selected tabs across websites. The extension captures page images during a save or when you request a preview refresh. You can turn off multi-tab previews in the extension settings.</p>
     <h2>3. Local Storage</h2>
     <p>Notes and images are stored in the extension&#x27;s IndexedDB database. Settings, installation identifiers, and similar information are kept in Chrome extension storage. Session information and some temporary data are kept in browser session storage or memory.</p>
     <p>Unsaved drafts and their attachments stay in the current Chrome profile. A draft is removed when you explicitly discard it or when its note is successfully saved. Local calendar settings and metadata stay on the device. Dates written in a saved note are part of its text and can sync with the note.</p>

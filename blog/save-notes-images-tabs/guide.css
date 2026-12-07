@@ -1,24 +1,43 @@
-.guide { padding-block-end: clamp(3rem, 6vw, 5.5rem); }
-.guide-intro h1 { text-wrap: pretty; }
-.guide-lede { max-width: 38ch; font-size: clamp(1.12rem, 2.5vw, 1.38rem); color: var(--muted); }
-.guide-demo { margin-block: clamp(1.6rem, 5vw, 2.8rem) 0; }
-.guide-demo video {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  border: 1px solid var(--line);
-  border-radius: .75rem;
-  background: #e8dfca;
+
+.document.guide {
+  width: min(53rem, calc(100% - 2.5rem));
+  padding-block: clamp(2rem, 5vw, 4rem) 5rem;
 }
-.guide-demo figcaption { padding-top: .65rem; color: var(--muted); font-size: .8rem; }
-.guide section p { max-width: 68ch; }
-.guide-cta {
+.guide-intro h1 {
+  max-width: 22ch;
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  line-height: 1.05;
+  letter-spacing: -.025em;
+}
+.guide-intro > p:not(.details) {
+  max-width: 62ch;
+  margin-top: 1.25rem;
+  font-size: clamp(1rem, 1.7vw, 1.16rem);
+  line-height: 1.55;
+  color: var(--muted);
+}
+.guide-intro .details { margin-top: 1rem; font-size: .875rem; }
+.guide-sections {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 1rem 1.5rem;
-  margin-top: 2.5rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--line);
+  gap: .25rem 1.5rem;
+  margin: 1.5rem 0 2rem;
+  padding-block: .5rem;
+  border-block: 1px solid var(--line);
+  font-size: .875rem;
+}
+.guide-sections a { display: inline-flex; align-items: center; min-height: 2.5rem; }
+.guide section { max-width: 68ch; }
+.guide section h2 { margin: 2.5rem 0 .75rem; font-size: clamp(1.65rem, 3vw, 2.25rem); letter-spacing: -.02em; scroll-margin-top: 1.5rem; }
+.guide section p, .guide section li { line-height: 1.65; }
+.guide ol, .guide ul { padding-inline-start: 1.5rem; }
+.guide li + li { margin-top: .5rem; }
+.guide .release-note { padding: 1rem 1.25rem; border-inline-start: 3px solid #9d8427; background: #f1ebd5; border-radius: 0; }
+.guide-demo { margin-block: 0 2rem; }
+.guide-demo video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: .5rem; background: var(--paper); }
+.guide-demo figcaption { padding-top: .5rem; color: var(--muted); font-size: .875rem; }
+.guide-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+@media (max-width: 480px) {
+  .guide-sections { column-gap: 1rem; }
 }
